@@ -376,8 +376,11 @@
     return '<div>' + (cap ? '<div class="photo-cap">' + cap + '</div>' : '') +
       '<div class="photo-drop' + (v ? ' has' : '') + '" data-drop="' + col + '">' +
       (v ? '<img src="' + esc(v) + '" alt="' + esc(col) + '">'
-         : '<div class="ph"><span class="big">📷</span><b>写真を撮る・選ぶ</b>' + (note || 'スマホで撮ったままでOK') + '</div>') +
+         : '<div class="ph"><span class="big">🖼</span><b>写真を選ぶ</b>' + (note || 'スマホで撮ったままでOK') + '</div>') +
       '<input type="file" accept="' + accept + '" data-photo="' + col + '" aria-label="' + esc(cap || col) + 'を選ぶ"></div>' +
+      // 新しい Android は accept="image/*" だとカメラの無い「写真の選択画面」が直接開く。
+      // カメラは capture つきの別ボタンで確実に起動する（パソコンでは CSS で隠す）
+      '<label class="btn-cam">📷 カメラで撮る<input type="file" accept="image/*" capture="environment" data-photo="' + col + '" aria-label="' + esc(cap || col) + 'をカメラで撮る"></label>' +
       (v ? '<div class="photo-tools">' + cropButtons(col) + '<button type="button" data-clear="' + col + '">写真を外す</button></div>' : '') + '</div>';
   }
 

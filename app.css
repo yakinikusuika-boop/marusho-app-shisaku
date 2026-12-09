@@ -170,6 +170,9 @@ input:focus,select:focus,textarea:focus{outline:3px solid #f6c38f;border-color:v
 .photo-drop .ph .big{font-size:34px;display:block}
 .photo-tools{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}
 .photo-tools button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:4px 10px;font-size:13px}
+.btn-cam{position:relative;display:flex;align-items:center;justify-content:center;gap:6px;margin-top:8px;min-height:46px;border:1.5px solid var(--orange);border-radius:10px;background:#fff8f0;color:var(--navy);font-weight:700;font-size:15px;cursor:pointer}
+.btn-cam input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+@media (hover:hover) and (pointer:fine){.btn-cam{display:none}}
 .photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .photo-pair .photo-drop{min-height:130px}
 .photo-cap{font-weight:700;font-size:14px;margin-bottom:4px}
