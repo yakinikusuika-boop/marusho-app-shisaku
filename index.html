@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14314d">
+<title>丸翔 ホームページ更新（試作品）</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css?v=20261209d">
+</head>
+<body>
+<div class="proto-band" role="note">試作品です。ここで入力しても、本物の台帳・ホームページは変わりません。</div>
+
+<header class="top">
+  <div class="brand">
+    <img src="sample/logo_marusho.png" alt="丸翔" width="84" height="35">
+    <span class="brand-title">ホームページ更新</span>
+    <span id="modeBadge" class="mode-badge"></span>
+  </div>
+  <nav class="tabs tabs-top" aria-label="切り替え">
+    <button type="button" data-tab="news">お知らせ</button>
+    <button type="button" data-tab="cases">施工事例</button>
+  </nav>
+  <div class="top-actions">
+    <button type="button" class="btn-reflect" data-act="reflect"></button>
+    <button type="button" class="btn-menu" data-act="menu" aria-label="メニュー">⋯</button>
+  </div>
+</header>
+<div id="modeBand" class="mode-band" hidden>練習用：本番のホームページには出ません</div>
+
+<main class="layout">
+  <section id="listPane" class="pane list-pane" aria-label="一覧"></section>
+  <section id="editPane" class="pane edit-pane" aria-label="入力"></section>
+</main>
+
+<nav class="bottom" aria-label="切り替え">
+  <button type="button" class="btn-reflect" data-act="reflect"></button>
+  <div class="tabs tabs-bottom">
+    <button type="button" data-tab="news"><span class="ico">📣</span>お知らせ</button>
+    <button type="button" data-tab="cases"><span class="ico">🏠</span>施工事例</button>
+  </div>
+</nav>
+
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="sample-data.js?v=20261209d"></script>
+<script src="app.js?v=20261209d"></script>
+</body>
+</html>

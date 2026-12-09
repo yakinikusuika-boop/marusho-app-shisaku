@@ -1,0 +1,15 @@
+{
+  "name": "丸翔 ホームページ更新（試作品）",
+  "short_name": "HP更新",
+  "description": "お知らせと施工事例を、スマホやパソコンから更新するアプリの試作品",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf8f4",
+  "theme_color": "#14314d",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
