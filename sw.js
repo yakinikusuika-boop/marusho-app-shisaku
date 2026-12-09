@@ -1,8 +1,8 @@
 // 試作品用：画面の部品だけを端末に覚えておき、電波が弱くても開けるようにする
-var CACHE = 'marusho-app-shisaku-20261209d';
+var CACHE = 'marusho-app-shisaku-20261209e';
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
-    return c.addAll(['./', 'index.html', 'app.css?v=20261209d', 'app.js?v=20261209d', 'sample-data.js?v=20261209d', 'manifest.json', 'icon-192.png', 'sample/logo_marusho.png']);
+    return c.addAll(['./', 'index.html', 'app.css?v=20261209e', 'app.js?v=20261209e', 'sample-data.js?v=20261209e', 'manifest.json', 'icon-192.png', 'sample/logo_marusho.png']);
   }));
   self.skipWaiting();
 });
